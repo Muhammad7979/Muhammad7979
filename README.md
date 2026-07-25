@@ -206,7 +206,7 @@ My long-term goal is to become a **Software Architect** capable of designing dis
 
 ### 📫 Let's Connect
 
-💼 **LinkedIn:** https://www.linkedin.com/in/muhammad-bin-masood-413812224/
+💼 **LinkedIn:** https://www.linkedin.com/in/binmasood-muhammad/
 
 📧 **Email:** [binmasood83@gmail.com](mailto:binmasood83@gmail.com)
 
